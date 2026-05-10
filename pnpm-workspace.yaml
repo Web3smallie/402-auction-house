@@ -1,0 +1,12 @@
+packages:
+  - 'packages/*'
+allowBuilds:
+  '@coinbase/x402': true
+  '@opensea/seaport-js': true
+  bigint-buffer: true
+  bufferutil: true
+  keccak: true
+  opensea-js: true
+  secp256k1: true
+  sharp: true
+  utf-8-validate: true
